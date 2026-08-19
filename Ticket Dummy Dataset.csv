@@ -1,0 +1,251 @@
+ticketID,status,client,ticketType,customerName,customerEmail,Handledby,createdAt,updatedAt,resolutionTime,recordAddedAt,daysSinceLastUpdate
+2406,Open,ABC Company,IT,Marissa Sharp,colemanedward@example.org,Mercedes Jones,2026-08-10 08:08:56,2026-08-10 17:56:48,9.8,2026-08-11 11:44:35,1
+8321,New,ENS Company,Infrastructure,David Matthews,qrodriguez@example.org,David Wilson,2026-07-26 13:34:17,2026-08-06 11:08:18,261.57,2026-08-11 11:44:35,5
+2134,New,Internal,IT,Rebecca Marshall,williamvalentine@example.com,Cynthia Roberts,2026-08-03 12:09:03,2026-08-08 20:17:03,128.13,2026-08-11 11:44:35,3
+4467,New,ABC Company,Infrastructure,Vicki Mcdonald,klawrence@example.com,Samuel Powell,2026-07-26 11:32:10,2026-08-09 13:49:39,338.29,2026-08-11 11:44:35,2
+6498,Open,ABC Company,Sales,Deanna Bradshaw,nicholaslopez@example.net,Holly Mclaughlin,2026-07-31 01:18:42,2026-08-01 05:57:19,28.64,2026-08-11 11:44:35,10
+8045,Pending,Internal,Support and Delivery,Lynn Smith,charlene52@example.com,Ashley Long,2026-07-23 18:50:10,2026-08-11 05:19:52,442.5,2026-08-11 11:44:35,0
+4060,Open,Internal,Infrastructure,Daniel Thompson,lewiscarl@example.com,Lindsey Brown,2026-07-27 20:02:06,2026-08-04 05:12:39,177.18,2026-08-11 11:44:35,7
+1624,Pending,Internal,Sales,Rebecca Hamilton,courtney89@example.org,Ann Kelley,2026-08-05 17:17:48,2026-08-06 15:09:02,21.85,2026-08-11 11:44:35,5
+7952,Pending,Internal,Sales,Margaret Harrison,farrellvincent@example.org,Jeremy Webb,2026-08-04 08:28:36,2026-08-10 06:45:50,142.29,2026-08-11 11:44:35,1
+1035,Pending,ABC Company,Infrastructure,Sarah Henderson,danielrodriguez@example.com,Elizabeth Stout,2026-07-27 17:14:32,2026-08-10 16:16:52,335.04,2026-08-11 11:44:35,1
+4847,Open,ABC Company,IT,David Anderson,nortonmichael@example.net,Jeffrey Ramirez,2026-08-07 14:50:45,2026-08-10 17:37:43,74.78,2026-08-11 11:44:35,1
+2788,Open,XYZ Company,Support and Delivery,Felicia Dixon,guerrerolaura@example.com,Holly Oneill,2026-07-29 15:25:50,2026-08-07 00:12:09,200.77,2026-08-11 11:44:35,4
+6888,Open,Internal,Support and Delivery,Christopher Cook,williambarker@example.org,Leslie Lyons,2026-07-22 15:12:01,2026-08-03 15:07:11,287.92,2026-08-11 11:44:35,8
+3383,Open,ABC Company,IT,Steven Taylor,chapmanzachary@example.net,Beth Owens,2026-07-31 01:52:32,2026-08-09 19:11:40,233.32,2026-08-11 11:44:35,2
+1187,Open,XYZ Company,Sales,Virginia Hammond,thomastaylor@example.com,Diane Sanchez,2026-07-26 02:35:29,2026-07-28 19:38:37,65.05,2026-08-11 11:44:35,14
+5220,Pending,XYZ Company,Infrastructure,Robert Marquez DDS,candace63@example.net,Leslie Anderson,2026-07-27 17:38:27,2026-08-09 09:34:28,303.93,2026-08-11 11:44:35,2
+1684,Open,ABC Company,IT,Sean Fields,mperez@example.com,Antonio Morris,2026-08-08 12:57:57,2026-08-10 14:14:41,49.28,2026-08-11 11:44:35,1
+2326,Pending,ENS Company,Other,Megan Adams,wrightlaura@example.org,Nicole French,2026-08-04 05:56:43,2026-08-08 07:08:10,97.19,2026-08-11 11:44:35,3
+2784,Pending,ENS Company,IT,Maria Wang,melanie81@example.org,Kayla Buck,2026-08-01 14:29:05,2026-08-11 11:29:07,237.0,2026-08-11 11:44:35,0
+6564,Pending,XYZ Company,Infrastructure,Jessica Ray,echoi@example.org,Amanda Morris,2026-07-29 16:37:46,2026-07-29 19:34:25,2.94,2026-08-11 11:44:35,13
+8498,Pending,ABC Company,Sales,Scott Wong,gmartin@example.com,Karen Kennedy,2026-08-05 06:37:34,2026-08-06 18:05:32,35.47,2026-08-11 11:44:35,5
+4565,Pending,ENS Company,Support and Delivery,Dr. Richard Castillo Jr.,kevinmorgan@example.com,Jennifer Boone,2026-07-28 09:19:15,2026-08-04 19:59:28,178.67,2026-08-11 11:44:35,7
+2375,Open,ENS Company,Support and Delivery,Christopher Fischer,zayers@example.com,Don Weeks,2026-07-23 13:57:41,2026-07-25 01:19:11,35.36,2026-08-11 11:44:35,17
+4075,Pending,Internal,Support and Delivery,Marc Mclean,collincalderon@example.net,Jeremiah Blevins,2026-08-02 07:28:17,2026-08-05 11:57:49,76.49,2026-08-11 11:44:35,6
+7402,Open,ABC Company,Other,Melinda Hudson,jessica61@example.com,Natalie Jenkins,2026-07-26 13:10:45,2026-08-05 06:38:42,233.47,2026-08-11 11:44:35,6
+5352,New,ABC Company,Sales,John French,vickie59@example.org,Jacqueline Edwards,2026-08-07 03:57:43,2026-08-08 07:23:35,27.43,2026-08-11 11:44:35,3
+7936,Pending,ENS Company,IT,Joshua Howard,williamskimberly@example.net,David Bishop,2026-08-06 09:02:14,2026-08-06 14:04:03,5.03,2026-08-11 11:44:35,5
+1278,New,XYZ Company,Other,Anthony Cannon,perezjohn@example.com,Martin Reyes,2026-07-29 00:29:22,2026-08-03 02:31:58,122.04,2026-08-11 11:44:35,8
+6770,Open,Internal,Sales,Cindy Vaughn,bellderek@example.com,Michelle Howard,2026-08-05 17:03:00,2026-08-09 09:57:21,88.91,2026-08-11 11:44:35,2
+8410,Pending,XYZ Company,Infrastructure,Jessica Chavez,billy38@example.org,Marie Crawford,2026-07-28 05:29:45,2026-07-30 10:59:53,53.5,2026-08-11 11:44:35,12
+8333,Pending,ENS Company,Other,Todd Brown,dmccall@example.org,Katherine Andrews,2026-08-11 09:28:59,2026-08-11 10:21:11,0.87,2026-08-11 11:44:35,0
+3702,Pending,ENS Company,Sales,Daniel Johnson,angela65@example.org,Stephanie Delgado,2026-08-03 03:00:14,2026-08-05 05:29:31,50.49,2026-08-11 11:44:35,6
+2373,New,ENS Company,Other,Melanie Hardy,estein@example.com,Thomas Rogers,2026-08-09 01:09:26,2026-08-10 23:10:56,46.02,2026-08-11 11:44:35,1
+2454,Pending,Internal,IT,Mark Stephenson,brittanybond@example.org,Christopher Wilcox,2026-07-29 06:05:31,2026-08-09 15:08:21,273.05,2026-08-11 11:44:35,2
+4652,New,XYZ Company,Other,Albert Grimes,thenderson@example.net,Alice Sanford,2026-08-10 17:55:21,2026-08-11 11:07:20,17.2,2026-08-11 11:44:35,0
+3367,Open,ENS Company,Support and Delivery,Jamie Garcia,rodriguezjohn@example.net,April Johnson,2026-08-04 18:14:52,2026-08-05 15:48:48,21.57,2026-08-11 11:44:35,6
+5573,Open,Internal,Infrastructure,Anthony Olson,karen33@example.com,Joseph Keith,2026-08-09 02:24:45,2026-08-11 08:32:14,54.12,2026-08-11 11:44:35,0
+4537,New,XYZ Company,Support and Delivery,Mary Taylor,wclark@example.org,Katrina Meza,2026-08-09 02:34:24,2026-08-10 03:50:59,25.28,2026-08-11 11:44:35,1
+7775,New,Internal,Infrastructure,Jeffrey Wang,marylopez@example.net,Michael Daniel,2026-07-26 23:50:06,2026-08-11 11:21:32,371.52,2026-08-11 11:44:35,0
+2034,New,ENS Company,IT,Justin Rodriguez,olawrence@example.org,Lori Soto,2026-07-26 11:06:10,2026-07-30 11:07:09,96.02,2026-08-11 11:44:35,12
+3935,Open,ENS Company,Other,Joshua Welch,rodgerschristopher@example.net,Erin Burns,2026-08-06 03:46:11,2026-08-08 20:47:13,65.02,2026-08-11 11:44:35,3
+4103,New,Internal,Other,Audrey Johnson,angela30@example.com,Cheyenne Richardson,2026-08-04 12:18:57,2026-08-08 17:22:15,101.06,2026-08-11 11:44:35,3
+2897,Pending,ENS Company,Infrastructure,Donna Powers,oevans@example.net,Allison Ferguson,2026-07-30 07:37:37,2026-08-01 14:07:18,54.49,2026-08-11 11:44:35,10
+6657,Open,Internal,Support and Delivery,Michael Mercer,ogilbert@example.org,Karen Howe,2026-07-31 14:59:06,2026-08-05 09:59:22,115.0,2026-08-11 11:44:35,6
+7539,Open,XYZ Company,Other,Jenna Mayer,hallrachel@example.com,Ashley Murray,2026-07-27 02:01:22,2026-08-11 04:48:53,362.79,2026-08-11 11:44:35,0
+2065,Open,ABC Company,Sales,Mrs. Debra Hernandez MD,wileyshannon@example.com,Jennifer Stevenson,2026-07-27 17:28:16,2026-08-01 04:51:05,107.38,2026-08-11 11:44:35,10
+7869,Open,Internal,Other,Monica Conrad,droberts@example.com,Nathan Lopez,2026-07-24 01:27:05,2026-08-06 17:08:46,327.69,2026-08-11 11:44:35,5
+8511,Open,XYZ Company,Support and Delivery,Krista Wilson,spencerjames@example.org,Patricia Hancock,2026-08-09 02:27:23,2026-08-09 05:49:35,3.37,2026-08-11 11:44:35,2
+1728,Pending,ABC Company,IT,Chris Arnold,fnguyen@example.com,Ernest Garcia,2026-08-04 13:08:21,2026-08-09 00:33:53,107.43,2026-08-11 11:44:35,2
+4094,New,ENS Company,Support and Delivery,Jay Jones,vazquezlisa@example.org,Justin Gill,2026-07-24 00:43:42,2026-08-09 18:47:12,402.06,2026-08-11 11:44:35,2
+7162,Pending,ABC Company,Support and Delivery,Michael Adams,carrolladam@example.org,Kaitlyn Lin MD,2026-08-01 01:35:14,2026-08-08 07:25:21,173.84,2026-08-11 11:44:35,3
+2141,Open,Internal,Support and Delivery,Tracy Walker,roy59@example.net,Brad Lopez,2026-07-29 19:42:15,2026-08-01 20:49:46,73.13,2026-08-11 11:44:35,10
+4392,New,ENS Company,Other,Cynthia Morris,harrisjohn@example.com,Danny Wilson,2026-07-23 02:48:04,2026-07-23 04:12:06,1.4,2026-08-11 11:44:35,19
+2093,Open,XYZ Company,Sales,Natasha Cole,eporter@example.net,Stephen Dominguez,2026-07-27 07:20:28,2026-07-30 03:03:54,67.72,2026-08-11 11:44:35,12
+4801,New,ABC Company,Sales,Daniel Wood,joshua77@example.net,Eric Townsend,2026-07-31 01:31:45,2026-08-06 16:05:28,158.56,2026-08-11 11:44:35,5
+2907,New,ABC Company,Support and Delivery,Kerry Elliott,mcintyrefrancisco@example.com,Carl Gutierrez,2026-07-25 23:38:00,2026-07-27 17:55:15,42.29,2026-08-11 11:44:35,15
+8326,Open,XYZ Company,Infrastructure,Eric Wang,collinsjoseph@example.net,Melissa Griffith,2026-07-23 05:07:47,2026-08-03 08:43:35,267.6,2026-08-11 11:44:35,8
+8925,Open,ENS Company,Other,Martha Gregory,kimberlycosta@example.com,Hector Mason DDS,2026-08-05 10:55:10,2026-08-06 17:00:10,30.08,2026-08-11 11:44:35,5
+3901,Pending,Internal,Other,Julie Castro,ahendricks@example.com,Charles Ramos,2026-07-24 22:09:08,2026-08-07 00:48:32,314.66,2026-08-11 11:44:35,4
+8808,New,ABC Company,Infrastructure,Victoria Mitchell,amandasantiago@example.net,Patrick Lopez,2026-08-07 15:34:40,2026-08-08 15:14:36,23.67,2026-08-11 11:44:35,3
+4470,New,XYZ Company,Support and Delivery,Benjamin Russell,robinsonmichelle@example.org,Alexandra Hendricks,2026-08-05 03:01:17,2026-08-11 00:06:51,141.09,2026-08-11 11:44:35,0
+3873,Pending,Internal,Support and Delivery,Donald Rice,craigmoreno@example.org,Jose Galvan,2026-08-07 09:09:04,2026-08-10 10:40:41,73.53,2026-08-11 11:44:35,1
+4369,Open,ABC Company,IT,Joshua Tapia,robert33@example.com,Brad Watkins,2026-07-29 22:05:36,2026-08-08 22:26:16,240.34,2026-08-11 11:44:35,3
+2240,New,Internal,Sales,Jeffrey Lane,jasonhenry@example.org,Kim Best,2026-08-08 07:33:10,2026-08-08 20:07:02,12.56,2026-08-11 11:44:35,3
+3703,Open,Internal,Infrastructure,Jessica Davis,paul87@example.net,Jason Mclaughlin,2026-08-02 14:03:07,2026-08-09 07:39:01,161.6,2026-08-11 11:44:35,2
+5495,New,Internal,Sales,Christopher Wade,wrightmelissa@example.com,Amanda Schneider,2026-07-24 11:52:02,2026-08-01 20:19:37,200.46,2026-08-11 11:44:35,10
+4456,Open,Internal,Infrastructure,Joan Palmer,jacksondavid@example.com,Ashley Miller,2026-08-07 06:24:46,2026-08-09 02:22:45,43.97,2026-08-11 11:44:35,2
+7971,Pending,ABC Company,Sales,Shannon Collins,nmarshall@example.net,Dakota Smith,2026-08-03 04:46:28,2026-08-08 04:57:44,120.19,2026-08-11 11:44:35,3
+2024,Pending,XYZ Company,Other,Melissa Tyler DVM,weberlauren@example.net,Jessica Wright,2026-07-24 11:51:45,2026-07-26 22:49:11,58.96,2026-08-11 11:44:35,16
+5418,Open,XYZ Company,IT,Antonio Johnson,david42@example.com,Juan Simmons,2026-08-05 21:46:33,2026-08-08 08:18:40,58.54,2026-08-11 11:44:35,3
+6885,Pending,ABC Company,Infrastructure,Laura Vang,diana21@example.org,Sean Burnett,2026-07-29 03:32:12,2026-08-10 19:20:10,303.8,2026-08-11 11:44:35,1
+8293,Open,XYZ Company,IT,Jesse Martinez,joshua89@example.org,Casey Welch,2026-07-31 14:49:45,2026-07-31 18:43:32,3.9,2026-08-11 11:44:35,11
+2157,Open,ABC Company,Sales,David Rogers,dhughes@example.com,Christopher Moody,2026-08-07 00:21:30,2026-08-11 10:42:02,106.34,2026-08-11 11:44:35,0
+4878,New,ENS Company,Sales,Benjamin Williams,suzannebarton@example.org,Mathew Webster,2026-08-06 08:18:56,2026-08-09 11:47:31,75.48,2026-08-11 11:44:35,2
+7685,Pending,Internal,Infrastructure,Joseph Jordan,amills@example.org,Tracy Kennedy,2026-08-05 10:03:04,2026-08-09 05:07:19,91.07,2026-08-11 11:44:35,2
+2468,Pending,Internal,Sales,Rebecca Morris,jonescody@example.com,Kaitlyn Schneider,2026-08-08 10:30:24,2026-08-09 21:34:43,35.07,2026-08-11 11:44:35,2
+1237,Open,XYZ Company,Infrastructure,Alexander Gomez,lindseyrhodes@example.com,Joshua Ferguson,2026-07-22 23:42:06,2026-07-25 16:37:13,64.92,2026-08-11 11:44:35,17
+8884,Pending,ABC Company,Sales,Daniel Williams,timothy76@example.net,Emily Miller,2026-08-05 04:30:31,2026-08-07 18:54:37,62.4,2026-08-11 11:44:35,4
+2495,Open,Internal,IT,Nicholas Flores,jason01@example.com,Christopher Stanley,2026-08-11 09:22:37,2026-08-11 10:06:12,0.73,2026-08-11 11:44:35,0
+2274,Pending,XYZ Company,Other,Brittany Rice,craigleslie@example.com,Michael Henry,2026-07-30 20:59:43,2026-08-05 06:39:04,129.66,2026-08-11 11:44:35,6
+3234,New,ENS Company,Infrastructure,Jacob Allen,wellsnicholas@example.org,Nicole Anderson,2026-08-06 07:17:26,2026-08-09 17:51:25,82.57,2026-08-11 11:44:35,2
+6765,Open,XYZ Company,IT,Brittany Lynn,fbruce@example.com,Kristin Kent,2026-08-04 17:05:52,2026-08-04 21:25:28,4.33,2026-08-11 11:44:35,7
+1828,Open,ABC Company,Support and Delivery,Candace Jackson,cdavis@example.com,Elizabeth Martin,2026-08-02 04:55:27,2026-08-07 03:46:59,118.86,2026-08-11 11:44:35,4
+1494,New,Internal,Infrastructure,Dustin Davis,pedwards@example.net,Stephen Diaz,2026-08-09 22:59:01,2026-08-11 03:09:00,28.17,2026-08-11 11:44:35,0
+4697,Pending,ENS Company,Sales,Tammy Anderson,gabrielpatton@example.net,Matthew Hardin,2026-08-02 06:55:35,2026-08-09 07:14:37,168.32,2026-08-11 11:44:35,2
+6651,New,XYZ Company,Infrastructure,Matthew Hatfield,jbaldwin@example.org,Charles Clayton,2026-07-30 18:13:04,2026-08-08 12:43:17,210.5,2026-08-11 11:44:35,3
+2437,Pending,ENS Company,Infrastructure,Justin Barber,tranjessica@example.net,Matthew Smith,2026-08-08 17:57:54,2026-08-11 05:34:00,59.6,2026-08-11 11:44:35,0
+2291,Open,ENS Company,Infrastructure,Jorge Thompson,jensenjoseph@example.com,Brandon George,2026-08-07 03:16:43,2026-08-11 07:58:10,100.69,2026-08-11 11:44:35,0
+1614,Pending,ABC Company,Support and Delivery,Johnny Elliott,curtisortiz@example.net,Brandon Bates,2026-08-02 23:06:36,2026-08-05 05:16:03,54.16,2026-08-11 11:44:35,6
+4232,Open,Internal,Infrastructure,Andrew Cooke,gibbsandrea@example.org,Michael Smith,2026-07-23 13:21:36,2026-07-25 10:51:23,45.5,2026-08-11 11:44:35,17
+4111,New,Internal,Sales,Robert Ross,angela21@example.com,Ronald Morgan,2026-08-11 07:58:46,2026-08-11 08:07:32,0.15,2026-08-11 11:44:35,0
+4441,New,ENS Company,Other,Justin Moore,daviseric@example.com,Laura Taylor,2026-08-10 20:32:11,2026-08-11 00:02:09,3.5,2026-08-11 11:44:35,0
+8456,Pending,Internal,IT,Victoria Moore,josephrandall@example.com,Christina Charles,2026-07-26 14:52:11,2026-08-06 02:32:59,251.68,2026-08-11 11:44:35,5
+3981,Pending,ENS Company,Support and Delivery,Kenneth Soto,davisscott@example.com,Samantha Brown,2026-07-27 17:45:06,2026-07-28 23:49:26,30.07,2026-08-11 11:44:35,14
+1143,Pending,ABC Company,Sales,Norma Franco,andrew14@example.org,Frank Flowers,2026-07-26 10:04:15,2026-08-08 06:08:16,308.07,2026-08-11 11:44:35,3
+6768,Open,Internal,Support and Delivery,Rachel Kramer,yolandawilliams@example.net,Erica Stone,2026-07-30 19:15:08,2026-08-04 14:05:15,114.84,2026-08-11 11:44:35,7
+6228,New,XYZ Company,Other,Jonathan Wright,ericasmith@example.net,Jacob Peterson,2026-07-23 23:39:52,2026-08-08 21:41:03,382.02,2026-08-11 11:44:35,3
+5309,New,ABC Company,IT,Natalie Moore,latasha09@example.net,Christian Nguyen,2026-07-27 08:04:33,2026-08-09 17:51:57,321.79,2026-08-11 11:44:35,2
+8666,Open,XYZ Company,Other,Keith White,swells@example.org,Kimberly Peterson,2026-07-28 10:26:40,2026-08-08 21:03:16,274.61,2026-08-11 11:44:35,3
+5754,Open,XYZ Company,Infrastructure,Patricia Gonzalez,victor26@example.net,Edward Garcia,2026-07-25 06:05:36,2026-07-26 15:45:00,33.66,2026-08-11 11:44:35,16
+4994,Open,ABC Company,IT,Erik Porter,herringjoshua@example.net,Lauren Glover,2026-08-02 21:45:42,2026-08-07 08:56:48,107.19,2026-08-11 11:44:35,4
+6160,New,ENS Company,Infrastructure,Dr. Brandon Santos,uwhite@example.com,Tim Bruce,2026-08-09 10:05:27,2026-08-09 19:46:33,9.69,2026-08-11 11:44:35,2
+8803,Pending,Internal,Support and Delivery,Stephanie Williams,qmanning@example.org,Evan Carrillo,2026-08-05 08:12:27,2026-08-08 21:46:10,85.56,2026-08-11 11:44:35,3
+8155,New,Internal,Other,Samuel Hernandez,robertsmith@example.org,Suzanne Lee,2026-07-27 08:29:51,2026-07-29 16:54:20,56.41,2026-08-11 11:44:35,13
+2580,Pending,ENS Company,Other,Paul Harris,jennifer24@example.net,Mark Robbins MD,2026-07-24 16:42:41,2026-08-04 11:21:59,258.65,2026-08-11 11:44:35,7
+4527,Pending,ABC Company,Infrastructure,Mr. Frank Moss DVM,rachael53@example.org,Robert Webb,2026-07-28 15:55:51,2026-08-06 12:09:18,212.22,2026-08-11 11:44:35,5
+8580,Open,ABC Company,IT,Ashley Copeland,vvega@example.net,Matthew Garner,2026-08-09 14:19:40,2026-08-10 07:29:37,17.17,2026-08-11 11:44:35,1
+4896,Open,ENS Company,Other,James Moran,mgutierrez@example.net,Paul Kelly,2026-07-30 04:43:29,2026-08-02 01:29:11,68.76,2026-08-11 11:44:35,9
+2116,Pending,ENS Company,IT,Lisa Chang,michaelrodriguez@example.net,Melinda Schwartz,2026-08-05 02:31:55,2026-08-06 14:32:05,36.0,2026-08-11 11:44:35,5
+7535,Pending,ABC Company,Support and Delivery,Sean Estes,singhbryce@example.org,Heidi Ramirez,2026-08-11 00:48:26,2026-08-11 10:01:46,9.22,2026-08-11 11:44:35,0
+6079,New,ABC Company,Infrastructure,Monica Roth,christopher83@example.com,Teresa Bailey,2026-08-01 17:13:35,2026-08-10 17:54:46,216.69,2026-08-11 11:44:35,1
+3288,Open,Internal,IT,Sandra Hancock,jason26@example.com,Michael Rodriguez,2026-07-25 11:28:18,2026-08-05 16:02:41,268.57,2026-08-11 11:44:35,6
+1497,Open,Internal,Infrastructure,Stephanie Faulkner,melissa85@example.com,Franklin Austin,2026-08-08 01:04:06,2026-08-09 16:48:41,39.74,2026-08-11 11:44:35,2
+4586,New,ABC Company,Infrastructure,Brenda Padilla,ggreen@example.org,Cody Garcia,2026-08-05 00:59:51,2026-08-07 18:27:38,65.46,2026-08-11 11:44:35,4
+7934,New,Internal,Support and Delivery,Amy Barron,bkennedy@example.org,Kristi Burgess,2026-08-07 17:01:29,2026-08-11 04:07:11,83.09,2026-08-11 11:44:35,0
+8300,Open,ABC Company,Infrastructure,Emily Walters,vpreston@example.net,John Woods,2026-07-27 01:41:36,2026-07-28 20:04:35,42.38,2026-08-11 11:44:35,14
+2152,Pending,ABC Company,Support and Delivery,Angela Smith,jasonrussell@example.org,Edgar Bennett,2026-08-11 09:03:52,2026-08-11 11:08:02,2.07,2026-08-11 11:44:35,0
+3564,Open,ENS Company,Support and Delivery,James Hale,dorseyrodney@example.net,Samuel Holland,2026-08-05 08:04:43,2026-08-06 02:16:46,18.2,2026-08-11 11:44:35,5
+3628,Pending,ENS Company,Infrastructure,Dr. Terry Moody,floreshannah@example.net,Elizabeth Harrington,2026-08-10 04:51:19,2026-08-10 17:37:55,12.78,2026-08-11 11:44:35,1
+8883,New,Internal,IT,David Martinez,toddrichardson@example.com,Michael Williamson,2026-08-10 15:06:57,2026-08-10 18:13:10,3.1,2026-08-11 11:44:35,1
+3848,Pending,Internal,IT,Cheryl Thomas,brucejennifer@example.net,Timothy Turner,2026-07-31 14:16:21,2026-08-05 10:13:37,115.95,2026-08-11 11:44:35,6
+3765,Open,XYZ Company,Sales,Katherine Rocha,vsims@example.com,Melissa Williams,2026-08-02 17:48:13,2026-08-08 16:10:00,142.36,2026-08-11 11:44:35,3
+5196,Pending,ABC Company,Infrastructure,Paul Cole,christopher41@example.org,Dr. Jennifer Gomez,2026-08-10 14:58:20,2026-08-10 22:16:01,7.29,2026-08-11 11:44:35,1
+4641,New,Internal,Other,Michael Frederick,saragonzales@example.net,Melissa Ballard,2026-07-28 15:15:02,2026-08-05 08:57:34,185.71,2026-08-11 11:44:35,6
+5072,New,ENS Company,Sales,David Schultz,qharper@example.org,Catherine Martinez,2026-08-06 03:05:48,2026-08-06 23:17:33,20.2,2026-08-11 11:44:35,5
+3155,New,Internal,Sales,Brian Douglas,dalecampbell@example.org,Angela Lewis,2026-07-26 10:08:58,2026-07-29 19:41:51,81.55,2026-08-11 11:44:35,13
+7066,Open,Internal,Support and Delivery,Mary Casey,jameskelly@example.net,Martha Rojas,2026-07-26 13:33:59,2026-08-07 13:40:46,288.11,2026-08-11 11:44:35,4
+4146,Pending,ABC Company,Sales,Devon Cameron,oliveralyssa@example.org,Marcus Robinson,2026-08-02 02:26:09,2026-08-08 21:55:27,163.49,2026-08-11 11:44:35,3
+2929,New,ABC Company,IT,Ryan Smith,bjohnson@example.org,Travis Hogan,2026-07-30 02:47:40,2026-07-31 05:26:48,26.65,2026-08-11 11:44:35,11
+6479,Pending,ABC Company,Infrastructure,Jaclyn King,barnetterica@example.net,Wendy Delacruz,2026-07-30 21:05:02,2026-08-05 18:41:00,141.6,2026-08-11 11:44:35,6
+1256,Pending,Internal,Infrastructure,David Foster,davisdaniel@example.net,Brenda Vega,2026-07-30 06:12:03,2026-08-08 19:33:39,229.36,2026-08-11 11:44:35,3
+1866,Pending,Internal,Support and Delivery,Paul Bell,donaldnoble@example.com,Hunter Decker,2026-07-30 13:24:15,2026-08-05 19:30:16,150.1,2026-08-11 11:44:35,6
+3257,Pending,ABC Company,Sales,Tamara Baker,brianhoward@example.net,Anthony Singh,2026-08-08 10:32:58,2026-08-09 16:04:20,29.52,2026-08-11 11:44:35,2
+1655,Open,Internal,Sales,Fernando Savage,lisajohnson@example.org,Manuel Rodriguez,2026-08-02 11:24:49,2026-08-04 19:46:31,56.36,2026-08-11 11:44:35,7
+1122,New,XYZ Company,Support and Delivery,Phillip Williams,jon28@example.net,Deborah Wilson,2026-07-29 23:59:15,2026-08-05 03:34:29,147.59,2026-08-11 11:44:35,6
+6528,New,ENS Company,Support and Delivery,Paul Marsh,awagner@example.org,Michael Ellis,2026-07-31 04:39:10,2026-08-08 03:45:53,191.11,2026-08-11 11:44:35,3
+8123,New,XYZ Company,Sales,Kimberly Bradley,johnrodriguez@example.com,Kimberly White,2026-07-31 11:32:18,2026-08-01 01:51:37,14.32,2026-08-11 11:44:35,10
+5822,Open,XYZ Company,Support and Delivery,Jared Hansen,april95@example.com,Kathy Valenzuela,2026-07-22 13:33:11,2026-07-29 22:01:41,176.47,2026-08-11 11:44:35,13
+1023,New,ENS Company,Support and Delivery,Allen Lucas,haley91@example.org,Steven Peters,2026-08-04 21:42:29,2026-08-09 02:43:06,101.01,2026-08-11 11:44:35,2
+5398,New,ABC Company,Other,Blake Moore,wilsonkeith@example.net,Anthony Garcia,2026-08-01 11:34:54,2026-08-09 19:56:50,200.37,2026-08-11 11:44:35,2
+1376,Open,Internal,Support and Delivery,Robin Fletcher,vcarpenter@example.com,Cynthia Ross,2026-07-29 16:31:09,2026-08-03 04:51:46,108.34,2026-08-11 11:44:35,8
+8757,Pending,XYZ Company,Sales,Katherine Elliott,munozangela@example.org,Jared Henderson,2026-07-28 16:12:37,2026-07-28 20:50:24,4.63,2026-08-11 11:44:35,14
+1530,Pending,XYZ Company,Infrastructure,Matthew Woods,gregory30@example.net,Dennis Parks,2026-07-22 20:16:41,2026-07-25 07:20:02,59.06,2026-08-11 11:44:35,17
+2546,New,ABC Company,Other,Alex Newton,lindseyclark@example.net,Tiffany Bennett,2026-08-07 03:57:10,2026-08-11 09:57:44,102.01,2026-08-11 11:44:35,0
+7797,New,ABC Company,IT,Melanie Brandt,flewis@example.com,Arthur Whitehead,2026-08-01 00:10:48,2026-08-07 16:04:41,159.9,2026-08-11 11:44:35,4
+1042,Pending,Internal,Infrastructure,Tyler Stevens,pscott@example.net,Kathleen Parks,2026-07-31 08:56:19,2026-08-08 11:30:13,194.56,2026-08-11 11:44:35,3
+7364,Open,ABC Company,IT,Katelyn Cortez,michelle01@example.net,Donna Miller,2026-07-25 11:39:07,2026-07-26 21:15:17,33.6,2026-08-11 11:44:35,16
+4504,Pending,Internal,Sales,Joseph Gutierrez,sarajenkins@example.net,Cassandra Estes,2026-08-04 21:43:25,2026-08-05 05:23:36,7.67,2026-08-11 11:44:35,6
+3905,Open,ENS Company,Infrastructure,Andrew Wilson,nielsenchristopher@example.net,Sarah Kane,2026-07-24 02:34:14,2026-08-02 11:31:39,224.96,2026-08-11 11:44:35,9
+4169,New,Internal,Other,Tina Mendez,laura78@example.com,John Fuller,2026-08-02 03:10:02,2026-08-09 03:32:06,168.37,2026-08-11 11:44:35,2
+2967,New,ABC Company,IT,Stephen Jackson,tonysanchez@example.org,Adam Warner,2026-07-24 09:09:54,2026-08-09 00:36:59,375.45,2026-08-11 11:44:35,2
+6281,Open,ENS Company,Sales,Chad Davidson,ashleybailey@example.com,Kathleen Molina,2026-07-26 06:27:25,2026-07-31 05:13:30,118.77,2026-08-11 11:44:35,11
+5159,Open,XYZ Company,Infrastructure,Jacob Clark,samantharomero@example.com,Amber Norris,2026-07-24 10:09:57,2026-08-03 21:21:28,251.19,2026-08-11 11:44:35,8
+8201,Open,XYZ Company,Other,Mike Farmer,robertsonjennifer@example.org,Michael Davis,2026-07-29 14:03:59,2026-08-02 11:12:25,93.14,2026-08-11 11:44:35,9
+4722,Pending,XYZ Company,Other,Sandra Barber,sheppardjustin@example.net,Tony Duffy,2026-07-27 03:26:37,2026-08-10 15:44:11,348.29,2026-08-11 11:44:35,1
+3021,Pending,Internal,Infrastructure,Zachary Bell,lori86@example.net,Kevin Cole,2026-07-28 18:04:53,2026-08-03 21:38:55,147.57,2026-08-11 11:44:35,8
+8467,Open,Internal,Sales,Angel Kelley,robbinslisa@example.net,Chad Barker,2026-07-23 19:47:13,2026-08-09 12:09:38,400.37,2026-08-11 11:44:35,2
+8667,Open,XYZ Company,Infrastructure,Sabrina Gardner,perezkyle@example.com,Stephanie Lee,2026-08-02 00:59:20,2026-08-09 18:54:37,185.92,2026-08-11 11:44:35,2
+4889,Pending,ABC Company,Infrastructure,Bernard Jones,jsnyder@example.org,Roberto Montes,2026-08-06 09:10:36,2026-08-10 21:08:05,107.96,2026-08-11 11:44:35,1
+4471,Open,Internal,IT,Samuel Gould,eray@example.net,Krista Smith,2026-07-22 14:04:40,2026-07-28 03:18:50,133.24,2026-08-11 11:44:35,14
+6654,New,XYZ Company,Other,Michael Burnett,ethanhughes@example.net,George Cooper,2026-08-09 09:31:37,2026-08-09 10:32:54,1.02,2026-08-11 11:44:35,2
+5887,New,Internal,Infrastructure,Kevin Torres,brianbanks@example.net,Sara Smith,2026-08-02 10:06:24,2026-08-07 10:11:52,120.09,2026-08-11 11:44:35,4
+4397,Open,Internal,IT,Kristina Smith,michellesanders@example.org,Eric Gonzalez,2026-07-31 20:33:36,2026-08-01 03:45:13,7.19,2026-08-11 11:44:35,10
+5721,New,ENS Company,Other,John Zavala,ksmith@example.com,Lisa Maddox,2026-08-11 09:31:10,2026-08-11 09:47:56,0.28,2026-08-11 11:44:35,0
+2734,New,ENS Company,Support and Delivery,Daniel Fowler,watkinsmarco@example.org,Audrey Jackson,2026-07-26 01:51:46,2026-08-07 22:49:56,308.97,2026-08-11 11:44:35,4
+4613,Pending,ABC Company,Sales,Mrs. Christine Elliott,kristy91@example.org,Katherine Jackson,2026-07-24 01:38:29,2026-07-27 09:21:26,79.72,2026-08-11 11:44:35,15
+1718,Open,ABC Company,Support and Delivery,Kimberly Moon PhD,melissagreene@example.net,Janet Proctor,2026-07-23 02:33:22,2026-08-06 02:34:23,336.02,2026-08-11 11:44:35,5
+8536,New,ABC Company,Support and Delivery,Suzanne Buchanan,bakerdaniel@example.net,Chase Campbell,2026-07-31 17:50:38,2026-08-10 15:50:07,237.99,2026-08-11 11:44:35,1
+1524,Open,ENS Company,IT,Richard Cunningham,frederickpratt@example.net,Timothy Marquez,2026-08-08 22:58:29,2026-08-10 07:44:38,32.77,2026-08-11 11:44:35,1
+7168,Pending,ENS Company,IT,Arthur Randolph,ugilbert@example.com,Regina Harrison,2026-08-03 14:07:33,2026-08-09 15:37:46,145.5,2026-08-11 11:44:35,2
+3784,New,Internal,Other,Randy Williams,colegina@example.net,David Miles,2026-08-09 20:50:57,2026-08-10 01:56:01,5.08,2026-08-11 11:44:35,1
+2348,New,Internal,Infrastructure,Lisa Simpson,bakermargaret@example.com,Danny Powell,2026-08-10 00:54:14,2026-08-10 22:45:30,21.85,2026-08-11 11:44:35,1
+1245,Pending,ABC Company,Sales,Terry Powers,hughesmark@example.net,Tiffany Clark,2026-07-26 09:28:28,2026-08-01 06:07:44,140.65,2026-08-11 11:44:35,10
+1878,Pending,Internal,Sales,Lee Gates,nbrown@example.org,Jillian Chavez DDS,2026-07-25 22:56:33,2026-08-03 21:02:11,214.09,2026-08-11 11:44:35,8
+8265,New,XYZ Company,Support and Delivery,Joseph Lewis,lorrainetorres@example.org,Brian Brown,2026-07-25 00:59:34,2026-07-31 10:09:36,153.17,2026-08-11 11:44:35,11
+8078,Pending,XYZ Company,Infrastructure,Jason Mayer,jaimegreen@example.net,Robert Knight,2026-08-09 12:46:06,2026-08-10 14:38:15,25.87,2026-08-11 11:44:35,1
+6111,Open,ENS Company,Sales,Patricia Cox,sararice@example.net,Amy Cox,2026-07-30 00:23:12,2026-08-09 07:55:52,247.54,2026-08-11 11:44:35,2
+1724,New,ABC Company,Other,Kathryn Gardner,licameron@example.org,Deborah Adams,2026-07-26 22:56:47,2026-07-30 06:38:56,79.7,2026-08-11 11:44:35,12
+2615,New,ENS Company,IT,Grace Grant,davidscott@example.com,Frederick Hicks,2026-08-07 06:33:49,2026-08-11 03:48:14,93.24,2026-08-11 11:44:35,0
+4021,Open,ABC Company,Support and Delivery,Sabrina Mann,jruiz@example.net,Terry Robinson,2026-08-11 07:19:18,2026-08-11 10:08:31,2.82,2026-08-11 11:44:35,0
+3779,New,XYZ Company,IT,Rachel Neal,ihunter@example.com,Destiny Morgan,2026-08-05 03:40:32,2026-08-08 21:34:53,89.91,2026-08-11 11:44:35,3
+5526,Open,ENS Company,Other,Christy Thompson,carlos91@example.org,Kelsey Gomez,2026-08-06 08:58:53,2026-08-11 02:33:58,113.58,2026-08-11 11:44:35,0
+8483,New,XYZ Company,Sales,Austin Smith,scottgriffin@example.com,Anthony Greene,2026-08-06 03:50:36,2026-08-10 17:09:06,109.31,2026-08-11 11:44:35,1
+6283,New,ENS Company,Sales,Elizabeth Lopez,hillcarl@example.com,Devin Baker,2026-08-03 22:12:43,2026-08-06 13:53:31,63.68,2026-08-11 11:44:35,5
+2699,New,ENS Company,Infrastructure,Molly Jackson,lindahodge@example.com,Jacob Delgado,2026-07-29 05:23:54,2026-07-31 11:45:26,54.36,2026-08-11 11:44:35,11
+7166,New,ENS Company,Infrastructure,Amy Beasley,campbelldavid@example.org,Robert Gonzalez,2026-08-03 13:28:09,2026-08-04 06:18:24,16.84,2026-08-11 11:44:35,7
+5065,Open,XYZ Company,Other,James Malone,robertspatricia@example.com,Monique Nolan,2026-07-25 12:43:05,2026-08-01 01:05:34,156.37,2026-08-11 11:44:35,10
+3897,Pending,Internal,Infrastructure,Sierra Gonzales,npineda@example.net,Scott Lee,2026-07-25 16:27:16,2026-08-09 13:36:30,357.15,2026-08-11 11:44:35,2
+5021,New,XYZ Company,Support and Delivery,Erin Adams,nicoleprice@example.org,Jordan Nelson,2026-07-22 20:48:36,2026-08-11 06:35:09,465.78,2026-08-11 11:44:35,0
+8380,Pending,ABC Company,Sales,Donald Solomon,carol35@example.com,Heidi Hinton,2026-07-25 21:01:36,2026-08-02 10:05:15,181.06,2026-08-11 11:44:35,9
+7265,Pending,ENS Company,Other,Donald Carpenter,hortonsydney@example.org,Nicholas Price,2026-07-28 03:33:46,2026-08-06 01:20:28,213.78,2026-08-11 11:44:35,5
+5463,New,Internal,Infrastructure,Steven Kennedy,lynnwatson@example.org,Aaron Brooks,2026-07-28 12:51:41,2026-07-29 16:24:43,27.55,2026-08-11 11:44:35,13
+6239,New,ABC Company,Other,Emily Carr,longmichael@example.com,Natalie Hampton,2026-08-01 04:47:06,2026-08-01 06:15:05,1.47,2026-08-11 11:44:35,10
+2443,New,ENS Company,IT,Nicholas Harris,jasonpatterson@example.org,Craig Brown,2026-07-26 11:54:56,2026-07-31 23:07:34,131.21,2026-08-11 11:44:35,11
+2973,Pending,ABC Company,Other,Annette Phillips,johnsullivan@example.org,Emily Wood,2026-07-26 20:56:32,2026-08-09 12:17:06,327.34,2026-08-11 11:44:35,2
+7985,New,ABC Company,IT,Christopher Galloway,katherinewong@example.org,Richard Turner,2026-08-06 12:06:55,2026-08-08 07:43:49,43.62,2026-08-11 11:44:35,3
+2368,New,Internal,IT,Melanie Fowler,robert33@example.net,Juan Baldwin,2026-07-24 08:12:41,2026-08-05 23:12:50,303.0,2026-08-11 11:44:35,6
+2500,Open,XYZ Company,Infrastructure,Troy Wang,mooreelizabeth@example.org,Nicole Barber,2026-07-30 11:18:41,2026-08-04 07:03:35,115.75,2026-08-11 11:44:35,7
+3797,Pending,XYZ Company,IT,Richard Brooks,averyzachary@example.com,Katherine Odonnell,2026-08-05 08:51:10,2026-08-06 07:59:48,23.14,2026-08-11 11:44:35,5
+4084,New,Internal,Support and Delivery,Patricia Morales DDS,john48@example.org,Bryan Smith,2026-08-01 07:55:10,2026-08-01 17:10:12,9.25,2026-08-11 11:44:35,10
+6207,Pending,XYZ Company,IT,Tracey Valenzuela,zthompson@example.com,Eric Bush,2026-08-11 02:36:21,2026-08-11 04:24:10,1.8,2026-08-11 11:44:35,0
+3279,Pending,Internal,IT,Timothy Flores,donovanmolly@example.org,Marcus Crawford,2026-07-25 23:01:29,2026-07-26 13:14:18,14.21,2026-08-11 11:44:35,16
+2483,Pending,ENS Company,IT,Troy Herman,mcguireandrew@example.net,Alyssa Pearson,2026-08-10 06:59:27,2026-08-10 09:29:47,2.51,2026-08-11 11:44:35,1
+6320,Pending,Internal,Sales,Mary Valencia,lawrencesullivan@example.net,Jeffrey Ayala,2026-08-11 10:48:06,2026-08-11 10:55:43,0.13,2026-08-11 11:44:35,0
+6793,Open,XYZ Company,Support and Delivery,Kenneth Ramsey,jcooley@example.org,Aaron Cohen,2026-07-25 16:18:43,2026-08-05 15:07:00,262.8,2026-08-11 11:44:35,6
+3605,New,XYZ Company,IT,Peter Brown,xmartinez@example.net,Aaron Rivera,2026-07-26 07:28:50,2026-07-31 15:41:55,128.22,2026-08-11 11:44:35,11
+1027,Open,XYZ Company,Other,Anne Thompson,matthew90@example.net,Lynn Cline,2026-07-31 21:29:14,2026-08-06 12:00:31,134.52,2026-08-11 11:44:35,5
+2614,New,XYZ Company,Infrastructure,Kelly Gordon,alexander70@example.com,Steven Long,2026-08-10 18:36:57,2026-08-11 08:01:48,13.41,2026-08-11 11:44:35,0
+4608,New,ABC Company,Infrastructure,Joy Hopkins,bdaniels@example.com,Mr. Brandon Jones,2026-07-27 21:25:51,2026-08-07 13:37:36,256.2,2026-08-11 11:44:35,4
+5012,New,ABC Company,Other,Kimberly Thomas,rebecca54@example.net,Michael Brown,2026-08-10 03:21:12,2026-08-11 05:08:39,25.79,2026-08-11 11:44:35,0
+2452,New,XYZ Company,Other,Charles Mitchell,olopez@example.org,Colin Jones,2026-08-08 20:56:35,2026-08-09 15:01:52,18.09,2026-08-11 11:44:35,2
+6561,New,ABC Company,IT,Seth Mclaughlin,ilin@example.org,Levi Barnes,2026-07-24 17:53:00,2026-08-05 10:54:41,281.03,2026-08-11 11:44:35,6
+4734,Pending,Internal,Support and Delivery,Brandon Rodriguez,chanson@example.net,Brent Hunt,2026-08-09 01:18:02,2026-08-10 06:18:00,29.0,2026-08-11 11:44:35,1
+6773,Pending,ENS Company,Sales,Cameron Leblanc,kreynolds@example.com,Jennifer Martinez,2026-07-23 16:06:36,2026-08-09 18:55:02,410.81,2026-08-11 11:44:35,2
+5345,Open,ABC Company,Support and Delivery,Kevin Mathis,jennifer17@example.net,Elizabeth Baker,2026-08-03 16:55:08,2026-08-04 16:16:10,23.35,2026-08-11 11:44:35,7
+4798,Open,Internal,Support and Delivery,Amy Nelson,connorrandolph@example.net,Jordan Walker,2026-07-27 04:14:24,2026-08-11 07:32:52,363.31,2026-08-11 11:44:35,0
+2754,Pending,XYZ Company,Other,Damon Moore,stephenhenderson@example.org,Daniel Cooper,2026-07-24 08:58:45,2026-07-26 11:53:42,50.92,2026-08-11 11:44:35,16
+7235,Pending,ENS Company,IT,Ashley Dominguez,xferrell@example.org,Ryan Stein,2026-08-05 04:30:47,2026-08-08 18:18:34,85.8,2026-08-11 11:44:35,3
+7217,Pending,Internal,IT,Sarah Brown,larry75@example.com,Steven Smith,2026-08-02 05:26:53,2026-08-09 07:47:42,170.35,2026-08-11 11:44:35,2
+2601,New,ABC Company,Sales,Tonya Vaughn,paul21@example.org,Jeffrey Duarte,2026-07-25 21:49:33,2026-08-02 09:13:56,179.41,2026-08-11 11:44:35,9
+3721,New,XYZ Company,Sales,Anthony Romero,nhoffman@example.org,Jasmine Goodman,2026-07-23 05:37:32,2026-08-04 06:50:11,289.21,2026-08-11 11:44:35,7
+1479,Open,ABC Company,Infrastructure,Carl Green,anahart@example.net,David Pena,2026-08-05 12:25:48,2026-08-08 16:56:55,76.52,2026-08-11 11:44:35,3
+8645,Open,Internal,Support and Delivery,Michael Hanson,cynthia54@example.com,Alexandra Powell,2026-07-31 19:29:42,2026-08-03 05:23:37,57.9,2026-08-11 11:44:35,8
+4376,Open,XYZ Company,Sales,Tina Smith,tuckerjoshua@example.org,Jennifer Friedman,2026-07-23 07:23:23,2026-08-03 02:49:50,259.44,2026-08-11 11:44:35,8
+3076,Open,ENS Company,Other,Denise Strickland,francesdunlap@example.com,Steve Castillo,2026-08-10 21:30:56,2026-08-11 10:27:39,12.95,2026-08-11 11:44:35,0
+5258,New,ABC Company,Infrastructure,Jamie Smith,haysmelissa@example.com,Christopher Sloan,2026-07-30 10:17:54,2026-08-05 08:05:19,141.79,2026-08-11 11:44:35,6
+2302,Open,Internal,IT,Dorothy Walker,johnsondavid@example.com,Rodney Mendez,2026-08-01 21:05:58,2026-08-02 07:40:12,10.57,2026-08-11 11:44:35,9
+1181,Pending,ABC Company,IT,Andrea Oneill,melanie48@example.net,Thomas Carroll,2026-07-25 06:14:37,2026-08-03 10:09:44,219.92,2026-08-11 11:44:35,8
+7111,New,Internal,Other,Mary Paul,collinsdanielle@example.net,Jason Hancock,2026-08-08 10:08:04,2026-08-10 12:26:22,50.3,2026-08-11 11:44:35,1
+1192,Pending,Internal,Support and Delivery,Elizabeth Macias,uhunt@example.net,Amy Taylor,2026-07-26 12:16:52,2026-07-27 14:58:14,26.69,2026-08-11 11:44:35,15
+1540,Pending,ABC Company,Support and Delivery,Carrie Owens,nicholasmccormick@example.org,Tammy Davis,2026-07-24 03:23:27,2026-07-28 01:53:42,94.5,2026-08-11 11:44:35,14
+3617,Pending,ABC Company,Infrastructure,Taylor Moore,warrensusan@example.com,Megan Martin,2026-07-23 15:58:05,2026-08-02 04:09:37,228.19,2026-08-11 11:44:35,9
+8566,New,Internal,Other,Hannah Henderson,rtaylor@example.com,Rebecca Lowe,2026-07-26 00:43:54,2026-08-04 04:11:47,219.46,2026-08-11 11:44:35,7
+3395,Open,Internal,Support and Delivery,Nicole Williams,davidwilson@example.net,Shane Evans,2026-08-07 14:31:33,2026-08-10 17:13:18,74.7,2026-08-11 11:44:35,1
+4770,Open,Internal,Support and Delivery,Lauren Spencer DDS,shawnhall@example.net,Mary Sanchez,2026-08-02 11:04:28,2026-08-07 01:51:43,110.79,2026-08-11 11:44:35,4
+6316,New,ENS Company,IT,Reginald Ortiz,katherinemaynard@example.net,Mr. Michael Doyle,2026-08-03 14:48:11,2026-08-11 05:52:18,183.07,2026-08-11 11:44:35,0
+8529,Pending,Internal,Infrastructure,Walter Oneal,carriedunn@example.net,Terry Snyder,2026-07-31 03:42:53,2026-08-05 18:49:37,135.11,2026-08-11 11:44:35,6
+1067,Open,ENS Company,Support and Delivery,Steven Jackson DDS,daviesjoshua@example.org,Vickie George,2026-07-27 11:59:00,2026-08-03 19:42:37,175.73,2026-08-11 11:44:35,8
+4298,Pending,Internal,Other,Bryan Nash,ffoster@example.org,Gregory Black,2026-08-03 21:21:12,2026-08-09 05:25:52,128.08,2026-08-11 11:44:35,2
+4891,Open,Internal,Support and Delivery,Antonio James,archerthomas@example.com,James Jackson,2026-07-29 17:23:51,2026-07-30 13:18:05,19.9,2026-08-11 11:44:35,12
+1796,Open,ABC Company,Other,Ernest Bartlett,qaustin@example.com,Sylvia Norris,2026-08-03 02:13:43,2026-08-04 11:50:37,33.62,2026-08-11 11:44:35,7
+3602,Pending,XYZ Company,Other,Sheila Williams,matthew12@example.net,Anthony Fisher,2026-07-30 15:34:05,2026-08-05 07:04:27,135.51,2026-08-11 11:44:35,6
+3992,Pending,ABC Company,Infrastructure,Michelle Sawyer,matthewhill@example.net,Beverly Williams,2026-08-01 17:14:18,2026-08-07 12:27:27,139.22,2026-08-11 11:44:35,4
+4361,Open,ABC Company,Sales,Christopher Lindsey,vanessa14@example.org,Carrie Diaz,2026-08-06 03:40:38,2026-08-06 05:54:28,2.23,2026-08-11 11:44:35,5
+3510,Pending,Internal,Sales,Ashley Ramos,mcconnelltracy@example.net,Laura Mckenzie,2026-07-28 02:41:00,2026-08-11 10:32:32,343.86,2026-08-11 11:44:35,0
+1429,Open,ABC Company,Infrastructure,Brendan Garza,angelamurphy@example.net,Dustin Walker,2026-07-23 19:03:58,2026-07-25 09:38:26,38.57,2026-08-11 11:44:35,17
+6529,Open,ABC Company,Other,Amber Horne,steven92@example.net,Kim Shaw,2026-08-05 04:32:09,2026-08-11 06:40:09,146.13,2026-08-11 11:44:35,0
+7788,New,Internal,Infrastructure,Angela Price,daviesthomas@example.net,Sheila Sherman,2026-08-04 03:23:08,2026-08-10 08:20:59,148.96,2026-08-11 11:44:35,1
+3253,Pending,XYZ Company,Support and Delivery,Alexandra Howard,lisahouse@example.net,John Long,2026-07-31 22:31:02,2026-08-04 08:42:30,82.19,2026-08-11 11:44:35,7
+2687,Open,ENS Company,IT,Brenda Rodriguez,reedmiranda@example.com,Alex Olson,2026-08-06 03:13:37,2026-08-06 05:48:53,2.59,2026-08-11 11:44:35,5
